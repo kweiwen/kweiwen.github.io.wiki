@@ -5,5 +5,5 @@
 | <img src="https://github.com/kweiwen/kweiwen.github.io/assets/15021145/cb7623a7-5c28-4b95-af53-5a7e377deae2.jpg" width="480"/> | 
 | <img src="https://github.com/kweiwen/kweiwen.github.io/assets/15021145/bf3e8127-9e65-4cb2-a5b8-91126842d7ef.jpg" width="480"/> | 
 | <img src="https://github.com/kweiwen/kweiwen.github.io/assets/15021145/9b073ac8-abe4-4639-87f1-3991d5c5e09f.jpg" width="480"/> | 
-| _[Link](https://www.discogs.com/artist/5792474-%E9%BB%83%E9%80%A3%E7%85%9C)_ |
+| _[Link](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E9%80%A3%E7%85%9C)_ |
 | _Live Sound by Kweiwen Tseng_ |
