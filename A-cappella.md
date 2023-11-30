@@ -2,4 +2,4 @@
 |:--:| 
 | <img src="https://github.com/kweiwen/kweiwen.github.io/assets/15021145/9b8c4fbf-0a82-4101-8534-76c37b9b397a.jpg" width="480"/> | 
 | _[Link](https://zoominnight.bandcamp.com/album/a-cappella)_ |
-| _Mastering by Tseng Kweiwen_ |
+| _Mastering by Kweiwen Tseng_ |
